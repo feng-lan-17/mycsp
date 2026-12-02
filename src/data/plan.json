@@ -1,0 +1,2455 @@
+{
+  "weeks": [
+    {
+      "id": "1",
+      "title": "第 1 周｜Day 1～7：语法、判断与循环",
+      "goal": "看到简单题能独立分析输入、条件、循环并输出结果。",
+      "materials": "洛谷官方入门 1～3；Hello 算法复杂度基础。",
+      "testNote": "D7：四道题限时 90 分钟，争取全 AC；能说明 int / long long / double 适用场景。",
+      "days": [
+        {
+          "day": "D1",
+          "topic": "cin/cout、变量、基本运算",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1001",
+              "name": "A+B",
+              "href": "https://www.luogu.com.cn/problem/P1001"
+            },
+            {
+              "tag": "L",
+              "id": "P5703",
+              "name": "苹果采购",
+              "href": "https://www.luogu.com.cn/problem/P5703"
+            },
+            {
+              "tag": "L",
+              "id": "P3954",
+              "name": "成绩",
+              "href": "https://www.luogu.com.cn/problem/P3954"
+            }
+          ]
+        },
+        {
+          "day": "D2",
+          "topic": "if/else、比较与逻辑",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P5710",
+              "name": "数的性质",
+              "href": "https://www.luogu.com.cn/problem/P5710"
+            },
+            {
+              "tag": "L",
+              "id": "P5711",
+              "name": "闰年判断",
+              "href": "https://www.luogu.com.cn/problem/P5711"
+            },
+            {
+              "tag": "L",
+              "id": "P5712",
+              "name": "Apples",
+              "href": "https://www.luogu.com.cn/problem/P5712"
+            }
+          ]
+        },
+        {
+          "day": "D3",
+          "topic": "多分支、取最小值",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P5713",
+              "name": "洛谷团队系统",
+              "href": "https://www.luogu.com.cn/problem/P5713"
+            },
+            {
+              "tag": "L",
+              "id": "P5714",
+              "name": "肥胖问题",
+              "href": "https://www.luogu.com.cn/problem/P5714"
+            },
+            {
+              "tag": "L",
+              "id": "P1909",
+              "name": "买铅笔",
+              "href": "https://www.luogu.com.cn/problem/P1909"
+            }
+          ]
+        },
+        {
+          "day": "D4",
+          "topic": "多条件、简单排序",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P5715",
+              "name": "三位数排序",
+              "href": "https://www.luogu.com.cn/problem/P5715"
+            },
+            {
+              "tag": "L",
+              "id": "P5716",
+              "name": "月份天数",
+              "href": "https://www.luogu.com.cn/problem/P5716"
+            },
+            {
+              "tag": "L",
+              "id": "P5717",
+              "name": "三角形分类",
+              "href": "https://www.luogu.com.cn/problem/P5717"
+            }
+          ]
+        },
+        {
+          "day": "D5",
+          "topic": "for/while、累加计数",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P5718",
+              "name": "找最小值",
+              "href": "https://www.luogu.com.cn/problem/P5718"
+            },
+            {
+              "tag": "L",
+              "id": "P5719",
+              "name": "分类平均",
+              "href": "https://www.luogu.com.cn/problem/P5719"
+            },
+            {
+              "tag": "L",
+              "id": "P5720",
+              "name": "一尺之棰",
+              "href": "https://www.luogu.com.cn/problem/P5720"
+            }
+          ]
+        },
+        {
+          "day": "D6",
+          "topic": "嵌套循环、输出格式",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P5721",
+              "name": "数字三角形",
+              "href": "https://www.luogu.com.cn/problem/P5721"
+            },
+            {
+              "tag": "L",
+              "id": "P5725",
+              "name": "求三角形",
+              "href": "https://www.luogu.com.cn/problem/P5725"
+            },
+            {
+              "tag": "L",
+              "id": "P1980",
+              "name": "计数问题",
+              "href": "https://www.luogu.com.cn/problem/P1980"
+            }
+          ]
+        },
+        {
+          "day": "D7",
+          "topic": "阶段测试 ①",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1046",
+              "name": "陶陶摘苹果",
+              "href": "https://www.luogu.com.cn/problem/P1046"
+            },
+            {
+              "tag": "L",
+              "id": "P1085",
+              "name": "不高兴的津津",
+              "href": "https://www.luogu.com.cn/problem/P1085"
+            },
+            {
+              "tag": "L",
+              "id": "P1422",
+              "name": "小玉家的电费",
+              "href": "https://www.luogu.com.cn/problem/P1422"
+            },
+            {
+              "tag": "L",
+              "id": "P4414",
+              "name": "ABC",
+              "href": "https://www.luogu.com.cn/problem/P4414"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "巩固读入与四则运算",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1421",
+              "name": "小玉买文具",
+              "href": "https://www.luogu.com.cn/problem/P1421"
+            },
+            {
+              "tag": "L",
+              "id": "P5708",
+              "name": "三角形面积",
+              "href": "https://www.luogu.com.cn/problem/P5708"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "第 2 周｜Day 8～14：数组与字符串入门",
+      "goal": "掌握一维/二维数组、频次统计与基本字符串；开始最早的 CSP 第一题。",
+      "testNote": "D14：3 道 CSP 真题限时 90 分钟；力争满分，并分析计数数组与两层循环复杂度。",
+      "days": [
+        {
+          "day": "D8",
+          "topic": "一维数组、反向遍历",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1427",
+              "name": "小鱼的数字游戏",
+              "href": "https://www.luogu.com.cn/problem/P1427"
+            },
+            {
+              "tag": "L",
+              "id": "P1428",
+              "name": "小鱼比可爱",
+              "href": "https://www.luogu.com.cn/problem/P1428"
+            },
+            {
+              "tag": "L",
+              "id": "P5726",
+              "name": "打分",
+              "href": "https://www.luogu.com.cn/problem/P5726"
+            }
+          ]
+        },
+        {
+          "day": "D9",
+          "topic": "计数数组、标记数组",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1047",
+              "name": "校门外的树",
+              "href": "https://www.luogu.com.cn/problem/P1047"
+            },
+            {
+              "tag": "L",
+              "id": "P2550",
+              "name": "彩票摇奖",
+              "href": "https://www.luogu.com.cn/problem/P2550"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201412A",
+              "name": "门禁系统",
+              "href": "https://oj.shumeng.tech/p/CSP201412A"
+            }
+          ]
+        },
+        {
+          "day": "D10",
+          "topic": "二维数组、矩阵",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P5731",
+              "name": "蛇形方阵",
+              "href": "https://www.luogu.com.cn/problem/P5731"
+            },
+            {
+              "tag": "L",
+              "id": "P5732",
+              "name": "杨辉三角",
+              "href": "https://www.luogu.com.cn/problem/P5732"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201503A",
+              "name": "图像旋转",
+              "href": "https://oj.shumeng.tech/p/CSP201503A"
+            }
+          ]
+        },
+        {
+          "day": "D11",
+          "topic": "字符、ASCII、大小写",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P5704",
+              "name": "字母转换",
+              "href": "https://www.luogu.com.cn/problem/P5704"
+            },
+            {
+              "tag": "L",
+              "id": "P5733",
+              "name": "自动修正",
+              "href": "https://www.luogu.com.cn/problem/P5733"
+            },
+            {
+              "tag": "L",
+              "id": "P1914",
+              "name": "凯撒密码",
+              "href": "https://www.luogu.com.cn/problem/P1914"
+            }
+          ]
+        },
+        {
+          "day": "D12",
+          "topic": "string、字符频次",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P5015",
+              "name": "标题统计",
+              "href": "https://www.luogu.com.cn/problem/P5015"
+            },
+            {
+              "tag": "L",
+              "id": "P1125",
+              "name": "笨小猴",
+              "href": "https://www.luogu.com.cn/problem/P1125"
+            },
+            {
+              "tag": "L",
+              "id": "P1308",
+              "name": "统计单词数",
+              "href": "https://www.luogu.com.cn/problem/P1308"
+            }
+          ]
+        },
+        {
+          "day": "D13",
+          "topic": "CSP 基础模拟入门",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201312A",
+              "name": "出现次数最多的数",
+              "href": "https://oj.shumeng.tech/p/CSP201312A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201403A",
+              "name": "相反数",
+              "href": "https://oj.shumeng.tech/p/CSP201403A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201509A",
+              "name": "数列分段",
+              "href": "https://oj.shumeng.tech/p/CSP201509A"
+            }
+          ]
+        },
+        {
+          "day": "D14",
+          "topic": "阶段测试 ②",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201409A",
+              "name": "相邻数对",
+              "href": "https://oj.shumeng.tech/p/CSP201409A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201604A",
+              "name": "折点计数",
+              "href": "https://oj.shumeng.tech/p/CSP201604A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201703A",
+              "name": "分蛋糕",
+              "href": "https://oj.shumeng.tech/p/CSP201703A"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "数组标记与简单统计加练",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P2141",
+              "name": "珠心算测验",
+              "href": "https://www.luogu.com.cn/problem/P2141"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201609A",
+              "name": "最大波动",
+              "href": "https://oj.shumeng.tech/p/CSP201609A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "第 3 周｜Day 15～21：必须掌握的 C++ STL",
+      "goal": "熟练 vector、sort、pair、map、set、stack、queue；理解容器适用场景。",
+      "testNote": "D21：3 道 CSP 第二题限时 150 分钟；至少两道完整 AC。自编括号匹配：只用 ()[]{} ，用 stack 实现。",
+      "days": [
+        {
+          "day": "D15",
+          "topic": "vector、遍历与动态大小",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P3156",
+              "name": "询问学号",
+              "href": "https://www.luogu.com.cn/problem/P3156"
+            },
+            {
+              "tag": "L",
+              "id": "P1152",
+              "name": "欢乐的跳",
+              "href": "https://www.luogu.com.cn/problem/P1152"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201503B",
+              "name": "数字排序",
+              "href": "https://oj.shumeng.tech/p/CSP201503B"
+            }
+          ]
+        },
+        {
+          "day": "D16",
+          "topic": "sort、unique、erase",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1177",
+              "name": "排序",
+              "href": "https://www.luogu.com.cn/problem/P1177"
+            },
+            {
+              "tag": "L",
+              "id": "P1271",
+              "name": "选举学生会",
+              "href": "https://www.luogu.com.cn/problem/P1271"
+            },
+            {
+              "tag": "L",
+              "id": "P1059",
+              "name": "明明的随机数",
+              "href": "https://www.luogu.com.cn/problem/P1059"
+            }
+          ]
+        },
+        {
+          "day": "D17",
+          "topic": "pair、结构体、自定义比较",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1093",
+              "name": "奖学金",
+              "href": "https://www.luogu.com.cn/problem/P1093"
+            },
+            {
+              "tag": "L",
+              "id": "P1781",
+              "name": "宇宙总统",
+              "href": "https://www.luogu.com.cn/problem/P1781"
+            },
+            {
+              "tag": "复练",
+              "id": "CSP201312A",
+              "name": "出现次数最多的数",
+              "href": "https://oj.shumeng.tech/p/CSP201312A"
+            }
+          ]
+        },
+        {
+          "day": "D18",
+          "topic": "map、set、键值与频次",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P5266",
+              "name": "学籍管理",
+              "href": "https://www.luogu.com.cn/problem/P5266"
+            },
+            {
+              "tag": "L",
+              "id": "P4305",
+              "name": "不重复数字",
+              "href": "https://www.luogu.com.cn/problem/P4305"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202305A",
+              "name": "重复局面",
+              "href": "https://oj.shumeng.tech/p/CSP202305A"
+            }
+          ]
+        },
+        {
+          "day": "D19",
+          "topic": "stack、queue",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1449",
+              "name": "后缀表达式",
+              "href": "https://www.luogu.com.cn/problem/P1449"
+            },
+            {
+              "tag": "L",
+              "id": "P1996",
+              "name": "约瑟夫问题",
+              "href": "https://www.luogu.com.cn/problem/P1996"
+            },
+            {
+              "tag": "自编",
+              "id": "—",
+              "name": "括号匹配（自编）",
+              "spec": "只用 ()[]{} 三种括号。读入一行字符串，用 stack 判断是否完全匹配。这是计划里的自编规格，不是官方题目。"
+            }
+          ]
+        },
+        {
+          "day": "D20",
+          "topic": "二维模拟、移动与碰撞",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201604B",
+              "name": "俄罗斯方块",
+              "href": "https://oj.shumeng.tech/p/CSP201604B"
+            },
+            {
+              "tag": "L",
+              "id": "P2670",
+              "name": "扫雷游戏",
+              "href": "https://www.luogu.com.cn/problem/P2670"
+            },
+            {
+              "tag": "L",
+              "id": "P1319",
+              "name": "压缩技术",
+              "href": "https://www.luogu.com.cn/problem/P1319"
+            }
+          ]
+        },
+        {
+          "day": "D21",
+          "topic": "阶段测试 ③",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201412B",
+              "name": "Z 字形扫描",
+              "href": "https://oj.shumeng.tech/p/CSP201412B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201703B",
+              "name": "学生排队",
+              "href": "https://oj.shumeng.tech/p/CSP201703B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201809B",
+              "name": "买菜",
+              "href": "https://oj.shumeng.tech/p/CSP201809B"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "map/频次与简单模拟加练",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1102",
+              "name": "A-B 数对",
+              "href": "https://www.luogu.com.cn/problem/P1102"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201709A",
+              "name": "打酱油",
+              "href": "https://oj.shumeng.tech/p/CSP201709A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "第 4 周｜Day 22～28：模拟算法专项",
+      "goal": "把长题面拆成规则、状态与处理顺序，保证边界正确。",
+      "testNote": "D28：限时 150 分钟，目标熟悉题 240/300；练过的题必须从零重写。",
+      "days": [
+        {
+          "day": "D22",
+          "topic": "字符串匹配、校验",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201312B",
+              "name": "ISBN 号码",
+              "href": "https://oj.shumeng.tech/p/CSP201312B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201409C",
+              "name": "字符串匹配",
+              "href": "https://oj.shumeng.tech/p/CSP201409C"
+            },
+            {
+              "tag": "L",
+              "id": "P1597",
+              "name": "语句解析",
+              "href": "https://www.luogu.com.cn/problem/P1597"
+            }
+          ]
+        },
+        {
+          "day": "D23",
+          "topic": "按序操作、状态更新",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201403B",
+              "name": "窗口",
+              "href": "https://oj.shumeng.tech/p/CSP201403B"
+            },
+            {
+              "tag": "L",
+              "id": "P1563",
+              "name": "玩具谜题",
+              "href": "https://www.luogu.com.cn/problem/P1563"
+            },
+            {
+              "tag": "L",
+              "id": "P1042",
+              "name": "乒乓球",
+              "href": "https://www.luogu.com.cn/problem/P1042"
+            }
+          ]
+        },
+        {
+          "day": "D24",
+          "topic": "网格与消除模拟",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201512B",
+              "name": "消除类游戏",
+              "href": "https://oj.shumeng.tech/p/CSP201512B"
+            },
+            {
+              "tag": "L",
+              "id": "P2615",
+              "name": "神奇的幻方",
+              "href": "https://www.luogu.com.cn/problem/P2615"
+            },
+            {
+              "tag": "复练",
+              "id": "P5731",
+              "name": "蛇形方阵",
+              "href": "https://www.luogu.com.cn/problem/P5731"
+            }
+          ]
+        },
+        {
+          "day": "D25",
+          "topic": "区间标记、重叠",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201409B",
+              "name": "画图",
+              "href": "https://oj.shumeng.tech/p/CSP201409B"
+            },
+            {
+              "tag": "复练",
+              "id": "CSP201809B",
+              "name": "买菜",
+              "href": "https://oj.shumeng.tech/p/CSP201809B"
+            },
+            {
+              "tag": "L",
+              "id": "P1614",
+              "name": "爱与愁的心痛",
+              "href": "https://www.luogu.com.cn/problem/P1614"
+            }
+          ]
+        },
+        {
+          "day": "D26",
+          "topic": "坐标、邻域",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201912B",
+              "name": "回收站选址",
+              "href": "https://oj.shumeng.tech/p/CSP201912B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202206B",
+              "name": "寻宝！大冒险！",
+              "href": "https://oj.shumeng.tech/p/CSP202206B"
+            },
+            {
+              "tag": "L",
+              "id": "P3654",
+              "name": "First Step",
+              "href": "https://www.luogu.com.cn/problem/P3654"
+            }
+          ]
+        },
+        {
+          "day": "D27",
+          "topic": "日期与一般模拟",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201509B",
+              "name": "日期计算",
+              "href": "https://oj.shumeng.tech/p/CSP201509B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201912A",
+              "name": "报数",
+              "href": "https://oj.shumeng.tech/p/CSP201912A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202006A",
+              "name": "线性分类器",
+              "href": "https://oj.shumeng.tech/p/CSP202006A"
+            }
+          ]
+        },
+        {
+          "day": "D28",
+          "topic": "阶段测试 ④",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202312A",
+              "name": "仓库规划",
+              "href": "https://oj.shumeng.tech/p/CSP202312A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202305A",
+              "name": "重复局面",
+              "href": "https://oj.shumeng.tech/p/CSP202305A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201604B",
+              "name": "俄罗斯方块",
+              "href": "https://oj.shumeng.tech/p/CSP201604B"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "分段统计与复杂规则模拟",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201512A",
+              "name": "数段划分",
+              "href": "https://oj.shumeng.tech/p/CSP201512A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201609B",
+              "name": "火车购票",
+              "href": "https://oj.shumeng.tech/p/CSP201609B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "第 5 周｜Day 29～35：复杂度、前缀和、差分与双指针",
+      "goal": "区分 O(n)/O(n²)/O(n log n)；用预处理降低计算量。",
+      "materials": "B 站入门算法课：双指针、一维/二维前缀和、差分。",
+      "testNote": "D35：限时 150 分钟，目标 250/300；能解释前缀和为何把区间求和降到 O(1)。自编：区间求和与矩形求和先暴力再前缀和。",
+      "days": [
+        {
+          "day": "D29",
+          "topic": "时间复杂度、枚举优化",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P2241",
+              "name": "统计方形",
+              "href": "https://www.luogu.com.cn/problem/P2241"
+            },
+            {
+              "tag": "复练",
+              "id": "P1428",
+              "name": "小鱼比可爱",
+              "href": "https://www.luogu.com.cn/problem/P1428"
+            },
+            {
+              "tag": "复练",
+              "id": "CSP202312A",
+              "name": "仓库规划",
+              "href": "https://oj.shumeng.tech/p/CSP202312A"
+            }
+          ]
+        },
+        {
+          "day": "D30",
+          "topic": "一维前缀和",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1614",
+              "name": "爱与愁的心痛",
+              "href": "https://www.luogu.com.cn/problem/P1614"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201809A",
+              "name": "卖菜",
+              "href": "https://oj.shumeng.tech/p/CSP201809A"
+            },
+            {
+              "tag": "自编",
+              "id": "—",
+              "name": "区间求和（自编）",
+              "spec": "自己定一个数组和若干询问 [l, r]。先写暴力，再改成一维前缀和，对照两次结果是否相同。"
+            }
+          ]
+        },
+        {
+          "day": "D31",
+          "topic": "二维前缀和",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202104B",
+              "name": "邻域均值",
+              "href": "https://oj.shumeng.tech/p/CSP202104B"
+            },
+            {
+              "tag": "复练",
+              "id": "CSP201409B",
+              "name": "画图",
+              "href": "https://oj.shumeng.tech/p/CSP201409B"
+            },
+            {
+              "tag": "自编",
+              "id": "—",
+              "name": "矩形区域求和（自编）",
+              "spec": "自己定一个矩阵和若干子矩形。先写暴力，再改成二维前缀和，对照两次结果是否相同。"
+            }
+          ]
+        },
+        {
+          "day": "D32",
+          "topic": "差分数组",
+          "probs": [
+            {
+              "tag": "复练",
+              "id": "P1047",
+              "name": "校门外的树",
+              "href": "https://www.luogu.com.cn/problem/P1047"
+            },
+            {
+              "tag": "L",
+              "id": "P2367",
+              "name": "语文成绩",
+              "href": "https://www.luogu.com.cn/problem/P2367"
+            },
+            {
+              "tag": "复练",
+              "id": "CSP201809A",
+              "name": "卖菜",
+              "href": "https://oj.shumeng.tech/p/CSP201809A"
+            }
+          ]
+        },
+        {
+          "day": "D33",
+          "topic": "双指针、区间",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1102",
+              "name": "A-B 数对",
+              "href": "https://www.luogu.com.cn/problem/P1102"
+            },
+            {
+              "tag": "L",
+              "id": "P1094",
+              "name": "纪念品分组",
+              "href": "https://www.luogu.com.cn/problem/P1094"
+            },
+            {
+              "tag": "复练",
+              "id": "CSP201809B",
+              "name": "买菜",
+              "href": "https://oj.shumeng.tech/p/CSP201809B"
+            }
+          ]
+        },
+        {
+          "day": "D34",
+          "topic": "稀疏数据与优化枚举",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202006B",
+              "name": "稀疏向量",
+              "href": "https://oj.shumeng.tech/p/CSP202006B"
+            },
+            {
+              "tag": "复练",
+              "id": "CSP202206B",
+              "name": "寻宝！大冒险！",
+              "href": "https://oj.shumeng.tech/p/CSP202206B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403B",
+              "name": "相似度计算",
+              "href": "https://oj.shumeng.tech/p/CSP202403B"
+            }
+          ]
+        },
+        {
+          "day": "D35",
+          "topic": "阶段测试 ⑤",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202006A",
+              "name": "线性分类器",
+              "href": "https://oj.shumeng.tech/p/CSP202006A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202006B",
+              "name": "稀疏向量",
+              "href": "https://oj.shumeng.tech/p/CSP202006B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202206B",
+              "name": "寻宝！大冒险！",
+              "href": "https://oj.shumeng.tech/p/CSP202206B"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "一维/二维前缀和加练",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1115",
+              "name": "最大子段和",
+              "href": "https://www.luogu.com.cn/problem/P1115"
+            },
+            {
+              "tag": "L",
+              "id": "P2004",
+              "name": "领地选择",
+              "href": "https://www.luogu.com.cn/problem/P2004"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "第 6 周｜Day 36～42：二分、贪心与基础数论",
+      "goal": "排序后二分、二分答案、贪心策略与质数判断。",
+      "testNote": "D42：限时 150 分钟；能手写标准二分、自定义比较与质数判断。",
+      "days": [
+        {
+          "day": "D36",
+          "topic": "二分查找、lower_bound",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P2249",
+              "name": "查找",
+              "href": "https://www.luogu.com.cn/problem/P2249"
+            },
+            {
+              "tag": "复练",
+              "id": "P1102",
+              "name": "A-B 数对",
+              "href": "https://www.luogu.com.cn/problem/P1102"
+            },
+            {
+              "tag": "L",
+              "id": "P1678",
+              "name": "高考志愿",
+              "href": "https://www.luogu.com.cn/problem/P1678"
+            }
+          ]
+        },
+        {
+          "day": "D37",
+          "topic": "二分答案与判定",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1873",
+              "name": "砍树",
+              "href": "https://www.luogu.com.cn/problem/P1873"
+            },
+            {
+              "tag": "L",
+              "id": "P2440",
+              "name": "木材加工",
+              "href": "https://www.luogu.com.cn/problem/P2440"
+            },
+            {
+              "tag": "自编",
+              "id": "—",
+              "name": "复写二分模板",
+              "spec": "合上资料，手写「升序数组里第一个大于等于 x 的位置」。写完再和笔记里的模板对照。"
+            }
+          ]
+        },
+        {
+          "day": "D38",
+          "topic": "最大化最小值 / 最小化最大值",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P2678",
+              "name": "跳石头",
+              "href": "https://www.luogu.com.cn/problem/P2678"
+            },
+            {
+              "tag": "L",
+              "id": "P1182",
+              "name": "数列分段",
+              "href": "https://www.luogu.com.cn/problem/P1182"
+            },
+            {
+              "tag": "L",
+              "id": "P3853",
+              "name": "路标设置",
+              "href": "https://www.luogu.com.cn/problem/P3853"
+            }
+          ]
+        },
+        {
+          "day": "D39",
+          "topic": "贪心、排序选取",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P2240",
+              "name": "部分背包",
+              "href": "https://www.luogu.com.cn/problem/P2240"
+            },
+            {
+              "tag": "L",
+              "id": "P1208",
+              "name": "混合牛奶",
+              "href": "https://www.luogu.com.cn/problem/P1208"
+            },
+            {
+              "tag": "L",
+              "id": "P1478",
+              "name": "陶陶摘苹果升级版",
+              "href": "https://www.luogu.com.cn/problem/P1478"
+            }
+          ]
+        },
+        {
+          "day": "D40",
+          "topic": "贪心 + 双指针",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1223",
+              "name": "排队接水",
+              "href": "https://www.luogu.com.cn/problem/P1223"
+            },
+            {
+              "tag": "复练",
+              "id": "P1094",
+              "name": "纪念品分组",
+              "href": "https://www.luogu.com.cn/problem/P1094"
+            },
+            {
+              "tag": "L",
+              "id": "P2676",
+              "name": "Bookshelf",
+              "href": "https://www.luogu.com.cn/problem/P2676"
+            }
+          ]
+        },
+        {
+          "day": "D41",
+          "topic": "质数、质因数分解",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1075",
+              "name": "质因数分解",
+              "href": "https://www.luogu.com.cn/problem/P1075"
+            },
+            {
+              "tag": "L",
+              "id": "P1304",
+              "name": "哥德巴赫猜想",
+              "href": "https://www.luogu.com.cn/problem/P1304"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202312B",
+              "name": "因子化简",
+              "href": "https://oj.shumeng.tech/p/CSP202312B"
+            }
+          ]
+        },
+        {
+          "day": "D42",
+          "topic": "阶段测试 ⑥",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202312B",
+              "name": "因子化简",
+              "href": "https://oj.shumeng.tech/p/CSP202312B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403A",
+              "name": "词频统计",
+              "href": "https://oj.shumeng.tech/p/CSP202403A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403B",
+              "name": "相似度计算",
+              "href": "https://oj.shumeng.tech/p/CSP202403B"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "贪心经典加练",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1803",
+              "name": "凌乱的 yyy",
+              "href": "https://www.luogu.com.cn/problem/P1803"
+            },
+            {
+              "tag": "L",
+              "id": "P1090",
+              "name": "合并果子",
+              "href": "https://www.luogu.com.cn/problem/P1090"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "第 7 周｜Day 43～49：递归、DFS、BFS 与基础图论",
+      "goal": "理解搜索状态、访问标记与图表示；解决简单迷宫与无权最短路。",
+      "testNote": "本周允许降低 AC 数量；重点能独立写出 DFS/BFS/并查集模板。D49 限时 3 小时。",
+      "days": [
+        {
+          "day": "D43",
+          "topic": "递归、递推与边界",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P5739",
+              "name": "计算阶乘",
+              "href": "https://www.luogu.com.cn/problem/P5739"
+            },
+            {
+              "tag": "L",
+              "id": "P1028",
+              "name": "数的计算",
+              "href": "https://www.luogu.com.cn/problem/P1028"
+            },
+            {
+              "tag": "L",
+              "id": "P1255",
+              "name": "数楼梯",
+              "href": "https://www.luogu.com.cn/problem/P1255"
+            }
+          ]
+        },
+        {
+          "day": "D44",
+          "topic": "DFS、组合与回溯",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1157",
+              "name": "组合的输出",
+              "href": "https://www.luogu.com.cn/problem/P1157"
+            },
+            {
+              "tag": "L",
+              "id": "P1706",
+              "name": "全排列",
+              "href": "https://www.luogu.com.cn/problem/P1706"
+            },
+            {
+              "tag": "L",
+              "id": "P1036",
+              "name": "选数",
+              "href": "https://www.luogu.com.cn/problem/P1036"
+            }
+          ]
+        },
+        {
+          "day": "D45",
+          "topic": "网格 DFS、连通块",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1596",
+              "name": "Lake Counting",
+              "href": "https://www.luogu.com.cn/problem/P1596"
+            },
+            {
+              "tag": "L",
+              "id": "P1162",
+              "name": "填涂颜色",
+              "href": "https://www.luogu.com.cn/problem/P1162"
+            },
+            {
+              "tag": "L",
+              "id": "P1101",
+              "name": "单词方阵",
+              "href": "https://www.luogu.com.cn/problem/P1101"
+            }
+          ]
+        },
+        {
+          "day": "D46",
+          "topic": "BFS、最短步数",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1135",
+              "name": "奇怪的电梯",
+              "href": "https://www.luogu.com.cn/problem/P1135"
+            },
+            {
+              "tag": "L",
+              "id": "P1443",
+              "name": "马的遍历",
+              "href": "https://www.luogu.com.cn/problem/P1443"
+            },
+            {
+              "tag": "L",
+              "id": "P2895",
+              "name": "Meteor Shower（选做）",
+              "href": "https://www.luogu.com.cn/problem/P2895"
+            }
+          ]
+        },
+        {
+          "day": "D47",
+          "topic": "邻接表、图遍历",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P5318",
+              "name": "查找文献",
+              "href": "https://www.luogu.com.cn/problem/P5318"
+            },
+            {
+              "tag": "L",
+              "id": "P3916",
+              "name": "图的遍历",
+              "href": "https://www.luogu.com.cn/problem/P3916"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201604D",
+              "name": "游戏（挑战）",
+              "href": "https://oj.shumeng.tech/p/CSP201604D"
+            }
+          ]
+        },
+        {
+          "day": "D48",
+          "topic": "并查集、MST 入门",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P3366",
+              "name": "最小生成树",
+              "href": "https://www.luogu.com.cn/problem/P3366"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201412D",
+              "name": "最优灌溉",
+              "href": "https://oj.shumeng.tech/p/CSP201412D"
+            },
+            {
+              "tag": "自编",
+              "id": "—",
+              "name": "复写并查集模板",
+              "spec": "合上资料，手写带路径压缩的 find，以及合并两个集合的 unite。"
+            }
+          ]
+        },
+        {
+          "day": "D49",
+          "topic": "阶段测试 ⑦",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1135",
+              "name": "奇怪的电梯",
+              "href": "https://www.luogu.com.cn/problem/P1135"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201409D",
+              "name": "最优配餐",
+              "href": "https://oj.shumeng.tech/p/CSP201409D"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201412D",
+              "name": "最优灌溉",
+              "href": "https://oj.shumeng.tech/p/CSP201412D"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "DFS 回溯与迷宫加练",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1219",
+              "name": "八皇后",
+              "href": "https://www.luogu.com.cn/problem/P1219"
+            },
+            {
+              "tag": "L",
+              "id": "P1605",
+              "name": "迷宫",
+              "href": "https://www.luogu.com.cn/problem/P1605"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "第 8 周｜Day 50～56：动态规划基础与复杂模拟衔接",
+      "goal": "定义 dp 状态与转移；把 STL/算法用于 CSP 第二、三题。",
+      "testNote": "D56：前两题争取全对，第三题争部分分；3 小时做题 + 至少 1 小时复盘第三题。",
+      "days": [
+        {
+          "day": "D50",
+          "topic": "递推型 DP、网格路径",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1002",
+              "name": "过河卒",
+              "href": "https://www.luogu.com.cn/problem/P1002"
+            },
+            {
+              "tag": "复练",
+              "id": "P1255",
+              "name": "数楼梯",
+              "href": "https://www.luogu.com.cn/problem/P1255"
+            },
+            {
+              "tag": "L",
+              "id": "P2437",
+              "name": "蜜蜂路线",
+              "href": "https://www.luogu.com.cn/problem/P2437"
+            }
+          ]
+        },
+        {
+          "day": "D51",
+          "topic": "0/1 背包、方案计数",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1048",
+              "name": "采药",
+              "href": "https://www.luogu.com.cn/problem/P1048"
+            },
+            {
+              "tag": "L",
+              "id": "P2871",
+              "name": "Charm Bracelet",
+              "href": "https://www.luogu.com.cn/problem/P2871"
+            },
+            {
+              "tag": "L",
+              "id": "P1164",
+              "name": "小 A 点菜",
+              "href": "https://www.luogu.com.cn/problem/P1164"
+            }
+          ]
+        },
+        {
+          "day": "D52",
+          "topic": "线性 DP",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1216",
+              "name": "数字三角形",
+              "href": "https://www.luogu.com.cn/problem/P1216"
+            },
+            {
+              "tag": "复练",
+              "id": "P1028",
+              "name": "数的计算",
+              "href": "https://www.luogu.com.cn/problem/P1028"
+            },
+            {
+              "tag": "L",
+              "id": "P1990",
+              "name": "覆盖墙壁",
+              "href": "https://www.luogu.com.cn/problem/P1990"
+            }
+          ]
+        },
+        {
+          "day": "D53",
+          "topic": "哈希、集合、频率",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202403A",
+              "name": "词频统计",
+              "href": "https://oj.shumeng.tech/p/CSP202403A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403B",
+              "name": "相似度计算",
+              "href": "https://oj.shumeng.tech/p/CSP202403B"
+            },
+            {
+              "tag": "复练",
+              "id": "CSP202305A",
+              "name": "重复局面",
+              "href": "https://oj.shumeng.tech/p/CSP202305A"
+            }
+          ]
+        },
+        {
+          "day": "D54",
+          "topic": "矩阵运算与变换",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202305B",
+              "name": "矩阵运算",
+              "href": "https://oj.shumeng.tech/p/CSP202305B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202406A",
+              "name": "矩阵重塑（其一）",
+              "href": "https://oj.shumeng.tech/p/CSP202406A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202406B",
+              "name": "矩阵重塑（其二）",
+              "href": "https://oj.shumeng.tech/p/CSP202406B"
+            }
+          ]
+        },
+        {
+          "day": "D55",
+          "topic": "模板替换、文本解析",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201509C",
+              "name": "模板生成系统",
+              "href": "https://oj.shumeng.tech/p/CSP201509C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201703C",
+              "name": "Markdown",
+              "href": "https://oj.shumeng.tech/p/CSP201703C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202503C",
+              "name": "模板展开（选做）",
+              "href": "https://oj.shumeng.tech/p/CSP202503C"
+            }
+          ]
+        },
+        {
+          "day": "D56",
+          "topic": "阶段测试 ⑧",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202406A",
+              "name": "202406A",
+              "href": "https://oj.shumeng.tech/p/CSP202406A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202406B",
+              "name": "202406B",
+              "href": "https://oj.shumeng.tech/p/CSP202406B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202406C",
+              "name": "文本分词",
+              "href": "https://oj.shumeng.tech/p/CSP202406C"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "01 背包模板加练",
+          "probs": [
+            {
+              "tag": "L",
+              "id": "P1049",
+              "name": "装箱问题",
+              "href": "https://www.luogu.com.cn/problem/P1049"
+            },
+            {
+              "tag": "L",
+              "id": "P1060",
+              "name": "开心的金明",
+              "href": "https://www.luogu.com.cn/problem/P1060"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "第 9 周｜Day 57～63：CSP 第三题专项",
+      "goal": "适应长题面；掌握字符串解析、事件模拟、状态维护。",
+      "testNote": "D63：限时 3 小时；前两题目标 180～200，第三题争取 40～70；先实现简单数据范围争部分分。",
+      "days": [
+        {
+          "day": "D57",
+          "topic": "命令行、路径解析",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201403C",
+              "name": "命令行选项",
+              "href": "https://oj.shumeng.tech/p/CSP201403C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201604C",
+              "name": "路径解析",
+              "href": "https://oj.shumeng.tech/p/CSP201604C"
+            },
+            {
+              "tag": "复练",
+              "id": "P1597",
+              "name": "语句解析",
+              "href": "https://www.luogu.com.cn/problem/P1597"
+            }
+          ]
+        },
+        {
+          "day": "D58",
+          "topic": "表达式与文本处理",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201912C",
+              "name": "化学方程式",
+              "href": "https://oj.shumeng.tech/p/CSP201912C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403C",
+              "name": "化学方程式配平",
+              "href": "https://oj.shumeng.tech/p/CSP202403C"
+            },
+            {
+              "tag": "L",
+              "id": "P1098",
+              "name": "字符串的展开",
+              "href": "https://www.luogu.com.cn/problem/P1098"
+            }
+          ]
+        },
+        {
+          "day": "D59",
+          "topic": "层级匹配、分词",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201809C",
+              "name": "元素选择器",
+              "href": "https://oj.shumeng.tech/p/CSP201809C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202406C",
+              "name": "文本分词",
+              "href": "https://oj.shumeng.tech/p/CSP202406C"
+            },
+            {
+              "tag": "复练",
+              "id": "P1308",
+              "name": "统计单词数",
+              "href": "https://www.luogu.com.cn/problem/P1308"
+            }
+          ]
+        },
+        {
+          "day": "D60",
+          "topic": "复杂字符串操作",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202409C",
+              "name": "补丁应用",
+              "href": "https://oj.shumeng.tech/p/CSP202409C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202503C",
+              "name": "模板展开",
+              "href": "https://oj.shumeng.tech/p/CSP202503C"
+            },
+            {
+              "tag": "复练",
+              "id": "CSP201509C",
+              "name": "模板生成系统",
+              "href": "https://oj.shumeng.tech/p/CSP201509C"
+            }
+          ]
+        },
+        {
+          "day": "D61",
+          "topic": "事件与状态维护",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201412C",
+              "name": "集合竞价",
+              "href": "https://oj.shumeng.tech/p/CSP201412C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202104C",
+              "name": "DHCP 服务器",
+              "href": "https://oj.shumeng.tech/p/CSP202104C"
+            },
+            {
+              "tag": "复练",
+              "id": "CSP201403B",
+              "name": "窗口",
+              "href": "https://oj.shumeng.tech/p/CSP201403B"
+            }
+          ]
+        },
+        {
+          "day": "D62",
+          "topic": "状态机、缓存与协议",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202412C",
+              "name": "缓存模拟",
+              "href": "https://oj.shumeng.tech/p/CSP202412C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202509C",
+              "name": "HTTP 头信息",
+              "href": "https://oj.shumeng.tech/p/CSP202509C"
+            },
+            {
+              "tag": "复练",
+              "id": "CSP201703C",
+              "name": "Markdown",
+              "href": "https://oj.shumeng.tech/p/CSP201703C"
+            }
+          ]
+        },
+        {
+          "day": "D63",
+          "topic": "阶段测试 ⑨",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202403A",
+              "name": "词频统计",
+              "href": "https://oj.shumeng.tech/p/CSP202403A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403B",
+              "name": "相似度计算",
+              "href": "https://oj.shumeng.tech/p/CSP202403B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403C",
+              "name": "化学方程式配平",
+              "href": "https://oj.shumeng.tech/p/CSP202403C"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "第三题字符串/状态机加练",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201709C",
+              "name": "JSON 查询",
+              "href": "https://oj.shumeng.tech/p/CSP201709C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201803C",
+              "name": "URL 映射",
+              "href": "https://oj.shumeng.tech/p/CSP201803C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "第 10 周｜Day 64～70：整套真题与考试节奏",
+      "goal": "单题能力转化为成套考试能力；练习分配时间与止损。",
+      "testNote": "D70：严格 4 小时；记录五题得分与耗时。熟题成绩主要衡量速度，不能当作陌生卷预测。",
+      "days": [
+        {
+          "day": "D64",
+          "topic": "2024-03 前三题限时重做",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202403A",
+              "name": "词频统计",
+              "href": "https://oj.shumeng.tech/p/CSP202403A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403B",
+              "name": "相似度计算",
+              "href": "https://oj.shumeng.tech/p/CSP202403B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403C",
+              "name": "化学方程式配平",
+              "href": "https://oj.shumeng.tech/p/CSP202403C"
+            }
+          ]
+        },
+        {
+          "day": "D65",
+          "topic": "第四、五题部分分",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202403D",
+              "name": "十滴水",
+              "href": "https://oj.shumeng.tech/p/CSP202403D"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403E",
+              "name": "文件夹合并（分析）",
+              "href": "https://oj.shumeng.tech/p/CSP202403E"
+            }
+          ]
+        },
+        {
+          "day": "D66",
+          "topic": "2024-06 综合模拟",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202406A",
+              "name": "矩阵重塑其一",
+              "href": "https://oj.shumeng.tech/p/CSP202406A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202406B",
+              "name": "矩阵重塑其二",
+              "href": "https://oj.shumeng.tech/p/CSP202406B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202406C",
+              "name": "文本分词",
+              "href": "https://oj.shumeng.tech/p/CSP202406C"
+            }
+          ]
+        },
+        {
+          "day": "D67",
+          "topic": "2024-09 综合模拟",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202409A",
+              "name": "密码",
+              "href": "https://oj.shumeng.tech/p/CSP202409A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202409B",
+              "name": "字符串变换",
+              "href": "https://oj.shumeng.tech/p/CSP202409B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202409C",
+              "name": "补丁应用",
+              "href": "https://oj.shumeng.tech/p/CSP202409C"
+            }
+          ]
+        },
+        {
+          "day": "D68",
+          "topic": "2024-12 综合模拟",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202412A",
+              "name": "移动",
+              "href": "https://oj.shumeng.tech/p/CSP202412A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202412B",
+              "name": "梦境巡查",
+              "href": "https://oj.shumeng.tech/p/CSP202412B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202412C",
+              "name": "缓存模拟",
+              "href": "https://oj.shumeng.tech/p/CSP202412C"
+            }
+          ]
+        },
+        {
+          "day": "D69",
+          "topic": "2025-03 前三题限时",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202503A",
+              "name": "数值积分",
+              "href": "https://oj.shumeng.tech/p/CSP202503A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202503B",
+              "name": "机器人饲养指南",
+              "href": "https://oj.shumeng.tech/p/CSP202503B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202503C",
+              "name": "模板展开",
+              "href": "https://oj.shumeng.tech/p/CSP202503C"
+            }
+          ]
+        },
+        {
+          "day": "D70",
+          "topic": "阶段测试 ⑩：四小时整套",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202409A",
+              "name": "A",
+              "href": "https://oj.shumeng.tech/p/CSP202409A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202409B",
+              "name": "B",
+              "href": "https://oj.shumeng.tech/p/CSP202409B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202409C",
+              "name": "C",
+              "href": "https://oj.shumeng.tech/p/CSP202409C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202409D",
+              "name": "D",
+              "href": "https://oj.shumeng.tech/p/CSP202409D"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202409E",
+              "name": "E",
+              "href": "https://oj.shumeng.tech/p/CSP202409E"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "经典第一、二题速度加练",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201909A",
+              "name": "小明苹果",
+              "href": "https://oj.shumeng.tech/p/CSP201909A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201909B",
+              "name": "小明苹果（续）",
+              "href": "https://oj.shumeng.tech/p/CSP201909B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "第 11 周｜Day 71～77：近年 CSP 专项",
+      "goal": "适应较新题面；巩固前三题，分析第四题部分分。",
+      "testNote": "D77：四小时模拟目标 300；已练过的题分别记录首次与重做成绩。",
+      "days": [
+        {
+          "day": "D71",
+          "topic": "2025-03 复测",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202503A",
+              "name": "数值积分",
+              "href": "https://oj.shumeng.tech/p/CSP202503A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202503B",
+              "name": "机器人饲养指南",
+              "href": "https://oj.shumeng.tech/p/CSP202503B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202503C",
+              "name": "模板展开",
+              "href": "https://oj.shumeng.tech/p/CSP202503C"
+            }
+          ]
+        },
+        {
+          "day": "D72",
+          "topic": "2025-06 前三题",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202506A",
+              "name": "正态分布",
+              "href": "https://oj.shumeng.tech/p/CSP202506A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202506B",
+              "name": "机器人复健指南",
+              "href": "https://oj.shumeng.tech/p/CSP202506B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202506C",
+              "name": "消息解码",
+              "href": "https://oj.shumeng.tech/p/CSP202506C"
+            }
+          ]
+        },
+        {
+          "day": "D73",
+          "topic": "2025-09 前三题",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202509A",
+              "name": "蒙特卡洛",
+              "href": "https://oj.shumeng.tech/p/CSP202509A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202509B",
+              "name": "水印检查",
+              "href": "https://oj.shumeng.tech/p/CSP202509B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202509C",
+              "name": "HTTP 头信息",
+              "href": "https://oj.shumeng.tech/p/CSP202509C"
+            }
+          ]
+        },
+        {
+          "day": "D74",
+          "topic": "2025-12 前三题",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202512A",
+              "name": "集合",
+              "href": "https://oj.shumeng.tech/p/CSP202512A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202512B",
+              "name": "数字变换",
+              "href": "https://oj.shumeng.tech/p/CSP202512B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202512C",
+              "name": "图片解码",
+              "href": "https://oj.shumeng.tech/p/CSP202512C"
+            }
+          ]
+        },
+        {
+          "day": "D75",
+          "topic": "2026-03 前三题",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202603A",
+              "name": "平衡数",
+              "href": "https://oj.shumeng.tech/p/CSP202603A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202603B",
+              "name": "机器人项目管理",
+              "href": "https://oj.shumeng.tech/p/CSP202603B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202603C",
+              "name": "进程通信",
+              "href": "https://oj.shumeng.tech/p/CSP202603C"
+            }
+          ]
+        },
+        {
+          "day": "D76",
+          "topic": "第四题部分分练习",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202403D",
+              "name": "十滴水",
+              "href": "https://oj.shumeng.tech/p/CSP202403D"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202406D",
+              "name": "货物调度",
+              "href": "https://oj.shumeng.tech/p/CSP202406D"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202506D",
+              "name": "月票发行",
+              "href": "https://oj.shumeng.tech/p/CSP202506D"
+            }
+          ]
+        },
+        {
+          "day": "D77",
+          "topic": "阶段测试 ⑪：四小时整套",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202512A",
+              "name": "A",
+              "href": "https://oj.shumeng.tech/p/CSP202512A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202512B",
+              "name": "B",
+              "href": "https://oj.shumeng.tech/p/CSP202512B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202512C",
+              "name": "C",
+              "href": "https://oj.shumeng.tech/p/CSP202512C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202512D",
+              "name": "D",
+              "href": "https://oj.shumeng.tech/p/CSP202512D"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202512E",
+              "name": "E",
+              "href": "https://oj.shumeng.tech/p/CSP202512E"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "第三题日历/规则模拟加练",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201503C",
+              "name": "节日",
+              "href": "https://oj.shumeng.tech/p/CSP201503C"
+            }
+          ]
+        },
+        {
+          "why": "速度复练经典校验题",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201312B",
+              "name": "ISBN 号码",
+              "href": "https://oj.shumeng.tech/p/CSP201312B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "第 12 周｜Day 78～84：最终冲刺",
+      "goal": "少学新知识，提高稳定性；用保留的陌生整卷做最终检测。",
+      "testNote": "D84 的 2026 年 5 月卷刻意保留：此前不要看题面/题解/代码。超出范围也按考试规则争部分分。",
+      "days": [
+        {
+          "day": "D78",
+          "topic": "经典基础真题速度",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201312A",
+              "name": "出现次数最多的数",
+              "href": "https://oj.shumeng.tech/p/CSP201312A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201503B",
+              "name": "数字排序",
+              "href": "https://oj.shumeng.tech/p/CSP201503B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201809B",
+              "name": "买菜",
+              "href": "https://oj.shumeng.tech/p/CSP201809B"
+            }
+          ]
+        },
+        {
+          "day": "D79",
+          "topic": "2023-05 综合复练",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202305A",
+              "name": "重复局面",
+              "href": "https://oj.shumeng.tech/p/CSP202305A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202305B",
+              "name": "矩阵运算",
+              "href": "https://oj.shumeng.tech/p/CSP202305B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202305C",
+              "name": "解压缩",
+              "href": "https://oj.shumeng.tech/p/CSP202305C"
+            }
+          ]
+        },
+        {
+          "day": "D80",
+          "topic": "2024-03 综合复练",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202403A",
+              "name": "词频统计",
+              "href": "https://oj.shumeng.tech/p/CSP202403A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403B",
+              "name": "相似度计算",
+              "href": "https://oj.shumeng.tech/p/CSP202403B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202403C",
+              "name": "化学方程式配平",
+              "href": "https://oj.shumeng.tech/p/CSP202403C"
+            }
+          ]
+        },
+        {
+          "day": "D81",
+          "topic": "2025-09 综合复练",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202509A",
+              "name": "蒙特卡洛",
+              "href": "https://oj.shumeng.tech/p/CSP202509A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202509B",
+              "name": "水印检查",
+              "href": "https://oj.shumeng.tech/p/CSP202509B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202509C",
+              "name": "HTTP 头信息",
+              "href": "https://oj.shumeng.tech/p/CSP202509C"
+            }
+          ]
+        },
+        {
+          "day": "D82",
+          "topic": "2026-03 综合复练",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202603A",
+              "name": "平衡数",
+              "href": "https://oj.shumeng.tech/p/CSP202603A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202603B",
+              "name": "机器人项目管理",
+              "href": "https://oj.shumeng.tech/p/CSP202603B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202603C",
+              "name": "进程通信",
+              "href": "https://oj.shumeng.tech/p/CSP202603C"
+            }
+          ]
+        },
+        {
+          "day": "D83",
+          "topic": "最终错题复盘",
+          "probs": [
+            {
+              "tag": "自编",
+              "id": "—",
+              "name": "近两周得分最低的 3 道题重做",
+              "spec": "从自己的记录里挑近两周得分最低的 3 道题，不看旧代码重写。"
+            },
+            {
+              "tag": "自编",
+              "id": "—",
+              "name": "复习 STL / 二分 / 前缀和 / BFS / DP 模板",
+              "spec": "默写排序去重、lower_bound、一维前缀和、网格 BFS、0-1 背包。写完再对照笔记。"
+            }
+          ]
+        },
+        {
+          "day": "D84",
+          "topic": "最终测试：保留陌生卷",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP202605A",
+              "name": "银行家舍入",
+              "href": "https://oj.shumeng.tech/p/CSP202605A"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202605B",
+              "name": "机器人宿管指南",
+              "href": "https://oj.shumeng.tech/p/CSP202605B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202605C",
+              "name": "死锁优化",
+              "href": "https://oj.shumeng.tech/p/CSP202605C"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202605D",
+              "name": "石子游戏",
+              "href": "https://oj.shumeng.tech/p/CSP202605D"
+            },
+            {
+              "tag": "C",
+              "id": "CSP202605E",
+              "name": "绝世好串",
+              "href": "https://oj.shumeng.tech/p/CSP202605E"
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "why": "考前速度与画图模拟",
+          "probs": [
+            {
+              "tag": "C",
+              "id": "CSP201409B",
+              "name": "画图",
+              "href": "https://oj.shumeng.tech/p/CSP201409B"
+            },
+            {
+              "tag": "C",
+              "id": "CSP201809A",
+              "name": "卖菜",
+              "href": "https://oj.shumeng.tech/p/CSP201809A"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    [
+      "D7",
+      "简单语法题几乎不出错",
+      "4 道基础题全 AC"
+    ],
+    [
+      "D14",
+      "CSP 第一题入门",
+      "3 道简单真题尽量全 AC"
+    ],
+    [
+      "D21",
+      "数组、STL、简单模拟",
+      "三题至少两题全 AC"
+    ],
+    [
+      "D28",
+      "第一题稳定、第二题有思路",
+      "熟悉题 240/300"
+    ],
+    [
+      "D42",
+      "熟练基础算法及常见 STL",
+      "同类专题 250/300"
+    ],
+    [
+      "D56",
+      "可以尝试第三题",
+      "前两题高正确率，第三题取得部分分"
+    ],
+    [
+      "D70",
+      "熟题整套模拟",
+      "开始接近 300/500"
+    ],
+    [
+      "D77",
+      "近年真题整套模拟",
+      "冲击 300/500"
+    ],
+    [
+      "D84",
+      "保留的陌生试卷",
+      "争取达到 300/500"
+    ]
+  ],
+  "examBudget": [
+    [
+      "第 1 题",
+      "15～20 分钟",
+      "争取 100 分"
+    ],
+    [
+      "第 2 题",
+      "25～40 分钟",
+      "争取 100 分"
+    ],
+    [
+      "第 3 题",
+      "60～90 分钟",
+      "力争完整通过"
+    ],
+    [
+      "第 4、5 题",
+      "60～100 分钟",
+      "争取部分分"
+    ],
+    [
+      "检查与修正",
+      "20～30 分钟",
+      "检查边界与错误"
+    ]
+  ]
+}
