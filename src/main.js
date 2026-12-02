@@ -50,13 +50,15 @@ function parseHash() {
   return { route, parts };
 }
 
+const ornament = (paths) => `<svg viewBox="0 0 120 120" aria-hidden="true">${paths}</svg>`;
+
 const app = document.querySelector("#app");
 app.innerHTML = `<a class="skip" href="#view">跳到正文</a>
 <div class="app">
   <aside class="side">
     <div class="brand">
-      <span class="brand-mark">CSP</span>
-      <div><strong>300 分备考</strong><em>84 天 · 只在本机打开</em></div>
+      <span class="brand-mark" aria-hidden="true">笺</span>
+      <div><strong>300 分备考</strong><em>84 天<br>只在本机打开</em></div>
     </div>
     <nav aria-label="页面">
       <a href="#/overview" data-route="overview">总览</a>
@@ -70,9 +72,17 @@ app.innerHTML = `<a class="skip" href="#view">跳到正文</a>
       <button type="button" id="clear-local">清除本机记录</button>
     </div>
   </aside>
-  <div class="main">
-    <div id="view" tabindex="-1"></div>
-    <p class="colophon">题面和题解以洛谷、曙梦 OJ、官方页面为准。本站不收录完整题面。勾选和草稿只留在这台浏览器里。</p>
+  <div class="sheet">
+    <div class="ornaments" aria-hidden="true">
+      <span class="ornament plum">${ornament('<path d="M18 96 C40 70 28 40 62 28"/><path d="M62 28 C70 46 58 58 46 62"/><circle cx="78" cy="36" r="7"/><circle cx="92" cy="24" r="5"/><circle cx="86" cy="48" r="4"/>')}</span>
+      <span class="ornament orchid">${ornament('<path d="M70 100 C68 60 40 48 34 22"/><path d="M70 100 C74 62 96 50 104 24"/><path d="M70 78 C52 70 48 50 58 40"/><path d="M72 78 C90 68 96 48 84 36"/>')}</span>
+      <span class="ornament bamboo">${ornament('<path d="M36 18 V102"/><path d="M36 40 H48"/><path d="M36 68 H26"/><path d="M58 18 V102"/><path d="M58 52 H72"/><path d="M58 82 H48"/>')}</span>
+      <span class="ornament mum">${ornament('<circle cx="60" cy="60" r="6"/><path d="M60 28 C68 40 68 48 60 54 C52 48 52 40 60 28"/><path d="M92 60 C80 68 72 68 66 60 C72 52 80 52 92 60"/><path d="M60 92 C52 80 52 72 60 66 C68 72 68 80 60 92"/><path d="M28 60 C40 52 48 52 54 60 C48 68 40 68 28 60"/>')}</span>
+    </div>
+    <div class="main">
+      <div id="view" tabindex="-1"></div>
+      <p class="colophon">题面和题解以洛谷、曙梦 OJ、官方页面为准。本站不收录完整题面。勾选和草稿只留在这台浏览器里。</p>
+    </div>
   </div>
 </div>`;
 

@@ -565,4 +565,182 @@ int main() {
       { type: "p", text: "PCS2 上可能直接看到完整代码。看懂和写得出差一次「合上页面再写」。复练的标记就是这个意思：隔几天，不看旧代码。" },
     ],
   },
+  {
+    id: "limits",
+    weeks: ["5", "9", "10", "11", "12"],
+    title: "打开题先看数据范围",
+    summary: "300 分里有一块是「这档数据，我写得完也跑得过」。第 5 周建立感觉，后面用来拿部分分。",
+    blocks: [
+      { type: "p", text: "「复杂度、前缀和、差分、双指针」那一页有一张粗表。这一页讲的是考试时怎么用它：先看范围，再决定写多慢的程序，而不是先想起最难的算法。" },
+      { type: "h", text: "题面里先找这三行" },
+      { type: "ol", items: [
+        "n、m 的上限。它决定循环能套几层。",
+        "每个数的范围。它决定用 `int` 还是 `long long`。10^9 乘 10^5 次相加，和一定超出 `int`。",
+        "有没有分组。有的题把测试分成几档，小的一档 n 很小。那一档就是你可以先用慢办法拿走的分。",
+      ] },
+      { type: "p", text: "不要假设「前三题一定简单」。范围写在题面后部时，先翻到那里，在纸上记下 n 的上限，再开始想做法。" },
+      { type: "h", text: "用乘法感觉循环有多重" },
+      { type: "p", text: "一层循环大约做 n 次，两层大约做 n² 次。n = 1000 时，n² 是一百万，通常来得及。n = 10^5 时，n² 是一百亿，来不及。下面这段把这两个数打出来。第二个数已经放不进 `int`，所以计数本身也要用 `long long`。" },
+      { type: "code", expect: "1000000\n10000000000\n", code: `#include <iostream>
+using namespace std;
+
+int main() {
+    long long small = 1000;
+    long long large = 100000;
+    cout << small * small << "\\n";
+    cout << large * large << "\\n";
+}
+` },
+      { type: "h", text: "部分分怎么落成代码" },
+      { type: "ul", items: [
+        "如果整题要 O(n log n)，但有一档 n ≤ 1000，就先写正确的二重循环，确认样例，再交。优化留到这档分已经在手里之后。",
+        "交之前删掉调试输出。多一行字，小数据的分也会没掉。",
+        "内存上，10^7 个 `int` 大约 40MB。这条路线里的数组一般不是瓶颈。真正容易爆的是 n = 10^5 时还开了一张 n×n 的表。",
+        "提交取哪一次、能不能反复交，以当场系统说明为准。平时在曙梦上可以多次提交，用这个习惯先保住写法简单的那一档。",
+      ] },
+      { type: "callout", tone: "info", title: "和第 4、5 题的关系", text: "计划里第 4、5 题的目标是部分分。读完范围仍然没有完整做法时，实现题面里最直接、对小 n 正确的那一部分，比空着不交有用。" },
+    ],
+  },
+  {
+    id: "greedy",
+    weeks: ["6"],
+    title: "贪心：先找一个反例",
+    summary: "第 6 周。排序之后按一个规则拿。拿之前用三个小数试，看会不会选错。",
+    blocks: [
+      { type: "p", text: "贪心是每一步都选眼前最好的，而且以后不反悔。它只在「这一步不会堵死更好的整体」时才对。说不出为什么可以不反悔，就先不要交。" },
+      { type: "h", text: "三个数就能否定一条规则" },
+      { type: "p", text: "假设规则是「永远先拿价值最大的整件」。物品是价值 5 重量 4、价值 4 重量 2、价值 4 重量 2，容量 4。先拿价值 5 的那件，容量刚好用完，总共 5。先拿两件价值 4 的，总共 8。规则错了。这种三件套比背口诀有用：换一个排序关键字之前，自己编三个数。" },
+      { type: "p", text: "能讲清楚的一种理由是相邻交换：把任意一个答案里相邻的两项对调，如果对调不会更好，那么按这个顺序排就是安全的。讲不清对调，规则就还没成立。" },
+      { type: "h", text: "这条计划里会反复出现的形状" },
+      { type: "ul", items: [
+        "按结束时刻从早到晚选、并且不选重叠的区间。代码在「二分、贪心和质数」那一页，那里约定右端点可以接下一段的左端点。",
+        "先排序，再从两头往中间看。小的配大的，装得下就配成一组。两个下标只往中间走，所以是 O(n)。",
+        "可以拆开的物品按单位价值拿。单位价值用交叉相乘比较，避免一开始就做除法：`x.v / x.w` 和 `y.v / y.w` 谁大，等价于 `x.v * y.w` 和 `y.v * x.w` 谁大，而且乘积用 `long long`。",
+      ] },
+      { type: "p", text: "下面三件都可以拆开：重量和价值是 (2, 10)、(3, 6)、(2, 6)，单位价值分别是 5、2、3。容量 4。先拿单位价值 5 的整件，再拿单位价值 3 的整件，总值 16。" },
+      { type: "code", expect: "16\n", code: `#include <algorithm>
+#include <iostream>
+#include <vector>
+using namespace std;
+
+struct Item { int w, v; };
+
+int main() {
+    vector<Item> items = {{2, 10}, {3, 6}, {2, 6}};
+    int cap = 4;
+    sort(items.begin(), items.end(), [](Item x, Item y) {
+        return 1LL * x.v * y.w > 1LL * y.v * x.w;
+    });
+    double got = 0;
+    for (Item it : items) {
+        if (cap == 0) break;
+        int take = min(cap, it.w);
+        got += (double)take * it.v / it.w;
+        cap -= take;
+    }
+    cout << (long long)(got + 0.5) << "\\n";
+}
+` },
+      { type: "callout", tone: "warn", title: "和第 6 周测试的关系", text: "D42 要求能手写标准二分、自定义比较和质数判断。贪心那部分，交之前留下你用来否定错误规则的那三个数。对了再写代码。" },
+    ],
+  },
+  {
+    id: "graph",
+    weeks: ["7"],
+    title: "图：点、边，以及先存哪一种",
+    summary: "第 7 周。迷宫和图的输入不是同一套下标。边先存对，DFS 和 BFS 才接得上去。",
+    blocks: [
+      { type: "p", text: "「DFS、BFS 和并查集」那一页写的是网格上的搜索，以及并查集。这一页补图本身：输入如果是 m 条边，要先变成一张能遍历的表。" },
+      { type: "h", text: "两种题，两种存法" },
+      { type: "ul", items: [
+        "迷宫、方阵：每个格子是一个点，上下左右是边。不必另建边表，四个方向的 `dx`、`dy` 就是这张图。",
+        "题面给「n 个点 m 条边」：用 `vector<vector<int>> g(n + 1)`。无向边两个方向都要 `push_back`。有向边只加题面说的那一个方向。",
+        "点从 1 编号时，数组开 `n + 1`，下标 0 空着。点从 0 编号时不要再加一，两种写法不要在同一题里混用。",
+      ] },
+      { type: "h", text: "连通块就是「还没走过的点再出发一次」" },
+      { type: "p", text: "下面 4 个点，只有边 1—2 和 2—3。从每个还没访问的点出发做一次 DFS，出发次数就是连通块数，应是 2。点 2 的度数是 2。" },
+      { type: "code", expect: "2\n2\n", code: `#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    int n = 4;
+    vector<vector<int>> graph(n + 1);
+    auto add = [&](int u, int v) {
+        graph[u].push_back(v);
+        graph[v].push_back(u);
+    };
+    add(1, 2);
+    add(2, 3);
+    vector<int> seen(n + 1);
+    int components = 0;
+    auto dfs = [&](auto&& self, int u) -> void {
+        seen[u] = 1;
+        for (int v : graph[u]) {
+            if (!seen[v]) self(self, v);
+        }
+    };
+    for (int i = 1; i <= n; i++) {
+        if (seen[i]) continue;
+        components++;
+        dfs(dfs, i);
+    }
+    cout << components << "\\n";
+    cout << (int)graph[2].size() << "\\n";
+}
+` },
+      { type: "p", text: "网格上的 BFS 换成这张表之后，队列里放的是点的编号，不再是坐标。第一次入队时标记，和网格那一页是同一条规则。无权最短路仍然是 BFS，不要改成 DFS。" },
+      { type: "h", text: "最小生成树只记这个形状" },
+      { type: "p", text: "边按权值从小到大看。两个端点已经在同一个并查集里，这条边会成环，丢掉；不在，就选上并把两个集合并起来。这就是第 7 周「最优灌溉」那一类题的骨架。并查集的代码在搜索那一页，这里不重写。证明先不用背，先能把「成环就丢」讲出来。" },
+      { type: "callout", tone: "info", title: "第 7 周的时间", text: "这一周允许少 AC 几题。能独立写出网格 DFS、无权 BFS、并查集，以及上面这种邻接表，就达到了计划里的要求。" },
+    ],
+  },
+  {
+    id: "debug",
+    weeks: ["1", "4", "10"],
+    title: "交上去之前：样例、边界、对拍",
+    summary: "第 1 周就用得上。WA 先对样例，TLE 先数循环，RE 先看下标。",
+    blocks: [
+      { type: "p", text: "评测只告诉你 WA、TLE 或 RE，不告诉你哪一行。本地能做的，是把这三类拆开，每次只查一种。" },
+      { type: "h", text: "对着样例看的是字符，不是「差不多」" },
+      { type: "ul", items: [
+        "多一个空格、少最后一行换行、调试时留下的文字，都是 WA。",
+        "样例没过，就不要猜后面的大数据。",
+        "样例过了仍 WA，按这个顺序看：下标是 0 还是 1、`int` 是不是先溢出、空串和 `n = 1`、答案要不要排序、有没有多输出。",
+      ] },
+      { type: "h", text: "这条路线上最常见的几处" },
+      { type: "ul", items: [
+        "`long long s = a + b`，如果 `a` 和 `b` 都是 `int`，相加时已经溢出。要写成 `1LL * a + b`。",
+        "`getline` 紧跟在 `cin >> n` 后面，会先读到剩下的换行。中间要 `cin.ignore()`。",
+        "`map[key]` 在 key 不存在时会插入 0。只想查询就用 `find`。",
+        "`unique` 只去掉相邻重复，不排序等于没去重。",
+        "`lower_bound` 要求序列已经按同一规则排好。",
+        "BFS 如果取出队首才标记，同一个点会进队很多次，既慢也容易错。放进队列时就标记。",
+        "空的 `stack` 不能 `top`。递归搜网格时，出界要在访问之前挡住。",
+      ] },
+      { type: "h", text: "对拍：慢的一份和快的一份比" },
+      { type: "p", text: "前缀和、二分、背包这类，先留一份直接的暴力。用同一组小数据跑两份，结果必须一样。下面用数组 `3 1 4 1` 的全部区间，对暴力求和和前缀和。不一致的次数应是 0。练习时可以把数组换成自己写的随机数；交题前删掉生成数据和调试输出。" },
+      { type: "code", expect: "0\n", code: `#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<int> a = {0, 3, 1, 4, 1};
+    int n = 4;
+    vector<long long> prefix(n + 1);
+    for (int i = 1; i <= n; i++) prefix[i] = prefix[i - 1] + a[i];
+    int mismatches = 0;
+    for (int l = 1; l <= n; l++) {
+        for (int r = l; r <= n; r++) {
+            long long brute = 0;
+            for (int k = l; k <= r; k++) brute += a[k];
+            if (brute != prefix[r] - prefix[l - 1]) mismatches++;
+        }
+    }
+    cout << mismatches << "\\n";
+}
+` },
+      { type: "p", text: "TLE 先数循环层数，对照「打开题先看数据范围」。算法已经是 O(n) 或 O(n log n) 仍超时，再打开 `cin` 加速。快读是最后一步。RE 优先怀疑越界和空容器，而不是改编译器。" },
+    ],
+  },
 ];

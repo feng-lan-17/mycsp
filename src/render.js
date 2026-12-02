@@ -86,10 +86,14 @@ const NOTE_SHORT = {
   stl: "STL 速查",
   sim: "模拟怎么拆",
   prefix: "前缀和与双指针",
-  binary: "二分和贪心",
+  binary: "二分和质数",
+  greedy: "贪心反例",
+  limits: "数据范围",
   search: "搜索和并查集",
+  graph: "图怎么存",
   dp: "动态规划",
   q3: "第三题",
+  debug: "样例和对拍",
   exam: "四小时节奏",
 };
 
@@ -115,7 +119,7 @@ export function renderOverview() {
     <article class="metric"><b>84 天</b><span>学习周期 · 12 周</span></article>
     <article class="metric"><b>2～3 h</b><span>每日投入 · 模拟日另计 4 h</span></article>
     <article class="metric"><b>300</b><span>目标分 · 满分 500</span></article>
-    <article class="metric"><b class="long">1–2 稳 · 3 争 · 4–5 部分</b><span>得分策略</span></article>
+    <article class="metric"><b class="long">1–2 稳 · 3 争<br>4–5 部分</b><span>得分策略</span></article>
   </section>
   <h2 id="goals">目标与策略</h2>
   <p>核心策略：第 1、2 题稳定满分，第 3 题争取完整解决，第 4、5 题尽量拿容易的部分分。不同场次难度会变，不要把「前三题一定简单」当成固定规律。</p>
@@ -304,7 +308,11 @@ function blocksHtml(blocks) {
 
 export function renderNotes(note) {
   const nav = NOTES.map((item) => {
-    const weeks = item.weeks.map((week) => `第 ${week} 周`).join("、");
+    const nums = item.weeks.map(Number);
+    const consecutive = nums.every((num, index) => index === 0 || num === nums[index - 1] + 1);
+    const weeks = consecutive && nums.length > 1
+      ? `第 ${nums[0]}–${nums[nums.length - 1]} 周`
+      : item.weeks.map((week) => `第 ${week} 周`).join("、");
     const label = NOTE_SHORT[item.id] || item.title;
     return `<a href="#/notes/${item.id}" class="${item.id === note.id ? "is-on" : ""}">${escapeHtml(label)}<small>${escapeHtml(weeks)}</small></a>`;
   }).join("");
